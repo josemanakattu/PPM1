@@ -4,14 +4,12 @@ import { ArrowRight, CheckCircle2 } from 'lucide-react';
 export default function Hero() {
   return (
     <section id="home" className="relative min-h-screen flex items-center pt-20 pb-16 overflow-hidden">
-      {/* Background Image & Overlay */}
-      <div className="absolute inset-0 z-0">
-        <img
-          src="https://images.unsplash.com/photo-1578496464522-861864149021?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80"
-          alt="Doha Skyline"
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/80 to-transparent" />
+      {/* Background Ambient Glow & Overlay */}
+      <div className="absolute inset-0 z-0 bg-[#070709]">
+        <div className="absolute inset-0 bg-gradient-to-br from-black via-[#0c0d10] to-[#151108]" />
+        <div className="absolute -top-40 -left-40 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-amber-500/5 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute inset-0 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:32px_32px] opacity-[0.03]" />
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
@@ -43,7 +41,7 @@ export default function Hero() {
               </a>
               <a
                 href="#services"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/5 border border-white/10 text-white font-bold uppercase text-sm tracking-widest hover:bg-white/10 transition-colors backdrop-blur-sm"
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/20 text-white font-bold uppercase text-sm tracking-widest hover:bg-white/10 transition-colors"
               >
                 Explore Services
               </a>
